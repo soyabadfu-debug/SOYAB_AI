@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOYAB AI — Autonomous Android Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Top Status Bar -->
+        <header class="header">
+            <div class="status-left">
+                <span class="pulse-dot"></span>
+                <span class="status-text">SOYAB CORE // ACTIVE</span>
+            </div>
+            <div class="status-right">
+                <span class="badge">SAMSUNG S23 OPTIMIZED</span>
+            </div>
+        </header>
+
+        <!-- Main Cinematic Display -->
+        <main class="main-display">
+            <!-- Central Avatar Area -->
+            <div class="avatar-container">
+                <div class="hud-ring ring-outer"></div>
+                <div class="hud-ring ring-inner"></div>
+                <div class="avatar-core">
+                    <div class="avatar-face">
+                        <div class="eye left"></div>
+                        <div class="eye right"></div>
+                        <div class="core-glow"></div>
+                    </div>
+                </div>
+                <div class="voice-wave" id="voiceWave">
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+
+            <!-- Agent Status Switcher -->
+            <div class="agents-bar">
+                <button class="agent-btn active" data-agent="soyab">SOYAB AI</button>
+                <button class="agent-btn" data-agent="tech">Technical</button>
+                <button class="agent-btn" data-agent="research">Research</button>
+                <button class="agent-btn" data-agent="strategic">Strategic</button>
+            </div>
+
+            <!-- Interactive Output / Dialogue Box -->
+            <div class="output-console" id="outputConsole">
+                <div class="message ai-msg">
+                    <span class="agent-tag">SOYAB AI</span>
+                    <p>System online. South African neural voice synched. Awaiting directive, Chief.</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Bottom Controls -->
+        <footer class="controls-bar">
+            <div class="input-wrapper">
+                <input type="text" id="userInput" placeholder="Ask SOYAB AI anything..." autocomplete="off">
+                <button id="sendBtn" class="icon-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                </button>
+            </div>
+            <button id="voiceBtn" class="mic-btn active">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18.5V22M8 22h8"/></svg>
+            </button>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
